@@ -1,1 +1,1 @@
-{"versionName": "1.25.2", "notes": "Lukuvirhe ei enää tyhjennä treenitietoja. Treenin hylkäys kysyy vahvistuksen. Yli kolmen viikon tauon jälkeen kuorma kevenee tauon pituuden mukaan. Liikkeen enimmäispaino rajoittaa nyt myös nykyistä painoa."}
+{"versionName": "1.27.0", "notes": "Lepoajastin hälyttää ajallaan myös lukitussa puhelimessa. Treeninäkymä siirtyy itse seuraavaan liikkeeseen. Haku tuntee salikielen. Viikkotaulu ja etusivu näyttävät saman treenin. Tekstit ovat suurempia. Lihasten palautumiskartta on poistettu."}
