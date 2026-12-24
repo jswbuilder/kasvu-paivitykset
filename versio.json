@@ -1,1 +1,1 @@
-{"versionName": "1.25.0", "notes": "Sovellus on nyt 22 kielellä: 19 uutta EU-kieltä, mm. ruotsi, viro, ranska, espanja, italia ja puola. Kielen voi vaihtaa asetuksista."}
+{"versionName": "1.25.1", "notes": "Lukuvirhe ei enää tyhjennä treenitietoja. Treenin hylkäys kysyy vahvistuksen. Yli kolmen viikon tauon jälkeen kuorma kevenee tauon pituuden mukaan. Liikkeen enimmäispaino rajoittaa nyt myös nykyistä painoa."}
