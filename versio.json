@@ -1,1 +1,1 @@
-{"versionName": "1.27.0", "notes": "Lepoajastin hälyttää ajallaan myös lukitussa puhelimessa. Treeninäkymä siirtyy itse seuraavaan liikkeeseen. Haku tuntee salikielen. Viikkotaulu ja etusivu näyttävät saman treenin. Tekstit ovat suurempia. Lihasten palautumiskartta on poistettu."}
+{"versionName": "1.27.1", "notes": "Lepoaika näkyy myös lukitusnäytöllä. Poistettu valinta Heikko palautuminen ja huomautus samojen lihasten kuormittumisesta. Treenin sovituksessa valittu aika näkyy heti etusivulla."}
