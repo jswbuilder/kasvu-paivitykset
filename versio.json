@@ -1,1 +1,1 @@
-{"versionName": "1.32.0", "notes": "Uusi treeninäkymä: liikkeet listana ja sarja kirjataan suoraan avatussa liikkeessä. Kun vaihdat liikkeen, voit valita koko liikepankista haulla tai lihasryhmittäin tai luoda oman liikkeen. Ohjelman järjestystä voi muuttaa."}
+{"versionName": "1.33.0", "notes": "Selkeämpi treeninäkymä: yksi sarja kerrallaan. Varastoon jääneiden toistojen numero kirjaa sarjan suoraan. Tehdyt liikkeet siirtyvät ylös, ja liikkeitä voi raahata treenin aikana. Levykuva ja lämmittelyt toimivat myös muun kuin 20 kg:n tangolla."}
