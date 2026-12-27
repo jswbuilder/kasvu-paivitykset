@@ -1,1 +1,1 @@
-{"versionName": "1.33.0", "notes": "Selkeämpi treeninäkymä: yksi sarja kerrallaan. Varastoon jääneiden toistojen numero kirjaa sarjan suoraan. Tehdyt liikkeet siirtyvät ylös, ja liikkeitä voi raahata treenin aikana. Levykuva ja lämmittelyt toimivat myös muun kuin 20 kg:n tangolla."}
+{"versionName": "1.34.0", "notes": "Lämmittelyt ja tangon levyt aukeavat i-kuvakkeesta. Yläpalkki näyttää jokaisen liikkeen sarjat, tehdyt vihreinä. Avoimen liikkeen voi pienentää, ja numerot ovat pienempiä. Päivitysilmoitus ei enää jää näkyviin asennuksen jälkeen."}
