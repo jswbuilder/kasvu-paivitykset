@@ -1,1 +1,1 @@
-{"versionName": "1.35.0", "notes": "Koko treeni näkyy yhtenä listana, ja sarjat ovat laatikoita. Napauta laatikkoa ja valitse, montako toistoa jäi varastoon, niin sarja kirjautuu. Tehdyt sarjat ja liikkeet ovat vihreitä. Uudet värit: vaaleanharmaa, musta ja vihreä. Myös kuvake vaihtui."}
+{"versionName": "1.35.1", "notes": "Treeninäkymässä on enemmän kontrastia: valkoiset kortit, tulevat sarjat harmaina, vuorossa oleva sarja mustalla reunalla ja tehdyt vihreinä. Myös painon ja toistojen kentät erottuvat paremmin."}
