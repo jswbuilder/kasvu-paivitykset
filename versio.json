@@ -1,1 +1,1 @@
-{"versionName": "1.41.1", "notes": "Korjattu: tilausnäkymä näyttää ilmaisen kokeilujakson oikein. Tilausnäkymän rastit ovat vihreitä."}
+{"versionName": "1.42.0", "notes": "Uutta: voit valita pelkällä kehonpainolla tehtävän ohjelman, jos välineitä ei ole. Korjattu: rajallisilla välineillä lihasryhmä ei enää jää pois, eikä tyhjä treenipäivä jumita vuoroa."}
