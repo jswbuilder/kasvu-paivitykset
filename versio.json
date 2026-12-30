@@ -1,1 +1,1 @@
-{"versionName": "1.42.0", "notes": "Uutta: voit valita pelkällä kehonpainolla tehtävän ohjelman, jos välineitä ei ole. Korjattu: rajallisilla välineillä lihasryhmä ei enää jää pois, eikä tyhjä treenipäivä jumita vuoroa."}
+{"versionName": "1.43.0", "notes": "Verkkosovelluksen testikäytölle tuli määräaika 31.1.2027. Android-sovellus toimii kuten ennenkin."}
