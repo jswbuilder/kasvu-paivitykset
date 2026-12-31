@@ -1,1 +1,1 @@
-{"versionName": "1.43.0", "notes": "Verkkosovelluksen testikäytölle tuli määräaika 31.1.2027. Android-sovellus toimii kuten ennenkin."}
+{"versionName": "1.43.1", "notes": "Uutta: treeni alkaa heti tilauksen jälkeen, liikkeen ohje avautuu sarjaikkunasta ja aloitus on lyhyempi. Ennätysten ja nousujen merkit ovat kultaiset. Korjattu: seitsemän liikkeen animaatio."}
